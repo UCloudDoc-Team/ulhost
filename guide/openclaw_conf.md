@@ -30,7 +30,7 @@
 选择相应的轻量应用云主机并进入详情页，点击**应用管理**即可对AIAgent进行配置。
 ![image](/images/appconf.png)
 
-在**应用管理**页面，找到**模型配置**，默认会为您配置[UModelVerse](https://docs.ucloud.cn/modelverse/README) 服务，集成各大主流大模型API能力，可直接选择API Key并选择需要接入OpenClaw的大模型。如需更详细的模型管理能力可点击跳转到[ModelVerse 控制台](https://console.ucloud.cn/modelverse/experience/api-keys)或参考[UModelVerse产品文档](https://docs.ucloud.cn/modelverse/README)。
+在**应用管理**页面，找到**模型配置**，默认会为您配置[UModelVerse](https://docs.ucloud.cn/modelverse/README) 服务，集成各大主流大模型API能力，可直接选择API Key并选择需要接入OpenClaw的大模型。如需更详细的模型管理能力可点击跳转到[ModelVerse 控制台](https://astraflow.ucloud.cn/modelverse/api-keys)。
 
 ![image](/images/appconf_model2.png)
 
