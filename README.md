@@ -27,8 +27,8 @@
      * 游戏专区
          * [游戏专区快速上手](/ulhost/guide/game_quickstart)
      * AI应用专区
+         * [云上MausBot快速部署说明](/ulhost/guide/mausbot_conf)
          * [云上OpenClaw快速部署说明](/ulhost/guide/openclaw_conf)
-         * [快速部署云上MausBot](/ulhost/guide/mausbot_conf)
          * [云上Hermes记忆管理配置指南](/ulhost/guide/hermes_memory)
          * [云上OpenClaw快速接入企业微信智能机器人](/ulhost/guide/openclaw_wecom)
          * [云上OpenClaw快速接入飞书](/ulhost/guide/openclaw_feishu)
