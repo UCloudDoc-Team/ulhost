@@ -196,6 +196,9 @@ http://<EIP>:8799
 4. 点击**添加服务器**。
 5. 返回聊天页，在右上角的模型选择器中选择刚添加的模型。如果列表未刷新，返回 AI 页面点击**重新检查**。
 
+<!-- 截图位：MausBot 的“更多服务器”配置表单 -->
+![image](/images/mausbot_modelverse.png)
+
 **填写说明**：
 
 * 基础 URL 只填 `https://api.modelverse.cn/v1`，不要包含 `/chat/completions`。
