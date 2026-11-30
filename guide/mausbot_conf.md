@@ -170,9 +170,9 @@ http://<EIP>:8799
 <!-- 截图位 7：在 MausBot 左下角点击设置，进入 AI 引擎配置 -->
 ![image](/images/mausbot_engine.png)
 
-### 使用UCloud星图模型服务
+### 使用AstraFlow模型服务
 
-除内置的模型提供方外，也可以将 UCloud 星图（ModelVerse）作为兼容 OpenAI 的第三方模型服务接入 MausBot。
+除内置的模型提供方外，也可以将 AstraFlow（ModelVerse）作为兼容 OpenAI 的第三方模型服务接入 MausBot。
 
 **获取 API Key**
 
@@ -188,9 +188,9 @@ http://<EIP>:8799
 
 | 配置项 | 填写内容 |
 |--------|----------|
-| 显示名称 | `UCloud 星图` |
+| 显示名称 | `AstraFlow` |
 | 基础 URL | `https://api.modelverse.cn/v1` |
-| API 密钥 | 星图 API Key |
+| API 密钥 | AstraFlow API Key |
 | 模型 ID | 可留空自动检测；不显示时手动填写 |
 
 4. 点击**添加服务器**。
@@ -330,6 +330,6 @@ A：不包含。镜像只提供运行环境和软件，Claude、Codex、Cursor �
 * [UCloud轻量应用云主机控制台](https://console.ucloud.cn/light-server/)
 * [MausBot官方文档](https://docs.openmausbot.com/)
 * [OpenMausBot开源地址](https://github.com/milind-soni/OpenMausBot)
-* [UCloud星图模型API文档](https://astraflow.ucloud.cn/reference/modelverse-api-protocol/llm/open-ai/chat/create-chat-completion)
+* [AstraFlow模型API文档](https://astraflow.ucloud.cn/reference/modelverse-api-protocol/llm/open-ai/chat/create-chat-completion)
 
 **注意**：本文档中的界面名称、端口和命令以 OpenMausBot `0.1.181` 镜像为准。镜像升级后，配对码格式或 Web UI 入口可能调整，请以实际界面为准。
