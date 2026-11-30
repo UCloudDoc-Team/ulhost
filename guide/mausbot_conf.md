@@ -203,7 +203,7 @@ http://<EIP>:8799
 
 * 基础 URL 只填 `https://api.modelverse.cn/v1`，不要包含 `/chat/completions`。
 * API 密钥只填 Key 本身，不要添加 `Bearer` 前缀。
-* 模型 ID 可以留空自动检测；如果模型选择器只显示示例模型，可手动填写 `gpt-5.5,glm-5.2,claude-sonnet-4-6` 等，实际以账号已开通的模型为准。
+* 模型 ID 可以留空自动检测；如果模型选择器只显示示例模型，可手动填写 GLM、DeepSeek、Qwen 系列的模型 ID，实际以账号已开通的模型为准。
 * 提供方列表中的 `Other (OpenAI-compatible)` 只是配置入口，实际表单位于**其他服务**中的**更多服务器**。
 
 ### 创建第一个Bot
