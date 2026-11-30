@@ -170,6 +170,39 @@ http://<EIP>:8799
 <!-- 截图位 7：在 MausBot 左下角点击设置，进入 AI 引擎配置 -->
 ![image](/images/mausbot_engine.png)
 
+### 使用UCloud星图模型服务
+
+除内置的模型提供方外，也可以将 UCloud 星图（ModelVerse）作为兼容 OpenAI 的第三方模型服务接入 MausBot。
+
+**获取 API Key**
+
+1. 登录 [AstraFlow 控制台](https://astraflow.ucloud.cn/modelverse/api-keys)。
+2. 进入**模型服务 → API Keys**，创建并复制 API Key。
+3. 如果当前账号看不到 API Keys 页面，请联系主账号管理员开通 ModelVerse API Key 权限。
+
+**在 MausBot 中配置**
+
+1. 在 MausBot 左下角点击**设置**，进入 **AI**。
+2. 展开**其他服务 → 你自己的模型服务器 → 更多服务器**。
+3. 按下表填写配置：
+
+| 配置项 | 填写内容 |
+|--------|----------|
+| 显示名称 | `UCloud 星图` |
+| 基础 URL | `https://api.modelverse.cn/v1` |
+| API 密钥 | 星图 API Key |
+| 模型 ID | 可留空自动检测；不显示时手动填写 |
+
+4. 点击**添加服务器**。
+5. 返回聊天页，在右上角的模型选择器中选择刚添加的模型。如果列表未刷新，返回 AI 页面点击**重新检查**。
+
+**填写说明**：
+
+* 基础 URL 只填 `https://api.modelverse.cn/v1`，不要包含 `/chat/completions`。
+* API 密钥只填 Key 本身，不要添加 `Bearer` 前缀。
+* 模型 ID 可以留空自动检测；如果模型选择器只显示示例模型，可手动填写 `gpt-5.5,glm-5.2,claude-sonnet-4-6` 等，实际以账号已开通的模型为准。
+* 提供方列表中的 `Other (OpenAI-compatible)` 只是配置入口，实际表单位于**其他服务**中的**更多服务器**。
+
 ### 创建第一个Bot
 
 模型配置完成后，在 Web UI 中创建一个 Bot，并完成以下设置：
@@ -294,5 +327,6 @@ A：不包含。镜像只提供运行环境和软件，Claude、Codex、Cursor �
 * [UCloud轻量应用云主机控制台](https://console.ucloud.cn/light-server/)
 * [MausBot官方文档](https://docs.openmausbot.com/)
 * [OpenMausBot开源地址](https://github.com/milind-soni/OpenMausBot)
+* [UCloud星图模型API文档](https://astraflow.ucloud.cn/reference/modelverse-api-protocol/llm/open-ai/chat/create-chat-completion)
 
 **注意**：本文档中的界面名称、端口和命令以 OpenMausBot `0.1.181` 镜像为准。镜像升级后，配对码格式或 Web UI 入口可能调整，请以实际界面为准。
