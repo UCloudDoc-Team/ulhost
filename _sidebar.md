@@ -19,7 +19,7 @@
      * [计费概述](/ulhost/buy/introduction)
      * 套餐定价
          * [常规专区套餐定价](/ulhost/buy/price/common)
-         * [跨境电商专区](/ulhost/buy/price/cross)
+         * [跨境电商专区套餐定价](/ulhost/buy/price/cross)
          * [常规专区超额流量定价](/ulhost/buy/price/traffic)
      * [资源过期回收](/ulhost/buy/recycle)
 * 操作指南
