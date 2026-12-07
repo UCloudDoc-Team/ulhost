@@ -1,15 +1,14 @@
 # 新功能发布记录
 
-> 记录轻量应用云主机的产品能力、控制台功能及重点应用上线情况；镜像版本明细请参见[镜像更新记录](/ulhost/notice/mirror.md)。
+> 记录轻量应用云主机的产品能力和控制台功能变更；镜像上线及版本明细请参见[镜像更新记录](/ulhost/notice/mirror.md)。
 
 | 发布时间 | 动态名称 | 动态描述 | 相关文档 | 发布范围 |
 | :------- | :------- | :------- | :------- | :------- |
-| 2026年11月 | MausBot 应用上线 | 新增 MausBot 个人智能体应用镜像，预装 OpenMausBot 服务端、Web UI 和 AI 引擎，完成配对与模型配置后即可使用 | [云上MausBot快速部署](/ulhost/guide/mausbot_conf.md) | 常规专区（美国洛杉矶） |
-| 2026年9月 | 游戏专区上线 | 上线轻量游戏专区，支持泰拉瑞亚、腐蚀（Rust）、幻兽帕鲁等游戏一键开服，并提供独立控制台管理服务器 | [游戏专区快速上手](/ulhost/guide/game_quickstart.md) | 游戏专区 |
-| 2026年5月 | Hermes 记忆管理 | Hermes 镜像新增 DBMemory 智能记忆增强，可绑定 UCloud PostgreSQL 实现对话记忆持久化和智能检索 | [云上Hermes记忆管理配置指南](/ulhost/guide/hermes_memory.md) | 常规专区 |
+| 2026年9月 | 游戏专区上线 | 上线轻量游戏专区，提供热门联机游戏一键开服、独立控制台管理及存档/Mod 管理能力 | [游戏专区快速上手](/ulhost/guide/game_quickstart.md) | 游戏专区 |
+| 2026年5月 | Hermes 记忆管理 | Hermes 应用新增 DBMemory 智能记忆增强，可绑定 UCloud PostgreSQL 实现对话记忆持久化和智能检索 | [云上Hermes记忆管理配置指南](/ulhost/guide/hermes_memory.md) | 常规专区 |
 | 2026年3月 | OpenClaw 默认模型配置 | 为 OpenClaw 用户默认创建 UModelVerse 的 API Key，并完成模型配置，简化接入流程 | 暂无 | 全量 |
 | 2026年3月 | 企业微信智能机器人接入 | 新增企业微信智能机器人通道，支持扫码绑定，提供更简便的配置方式 | [云上OpenClaw快速接入企业微信智能机器人](/ulhost/guide/openclaw_wecom.md) | 全量 |
-| 2026年2月 | OpenClaw 应用专区上线 | 上线 OpenClaw 2026.2.17 应用镜像，并将模型配置、通道配置和 Skills 配置接入控制台可视化界面，支持飞书、QQ、钉钉和企业微信通道 | [云上OpenClaw快速部署](/ulhost/guide/openclaw_conf.md) | 全量 |
+| 2026年2月 | OpenClaw 控制台可视化配置 | 将模型配置、通道配置和 Skills 配置接入控制台可视化界面，支持飞书、QQ、钉钉和企业微信通道 | [云上OpenClaw快速部署](/ulhost/guide/openclaw_conf.md) | 全量 |
 | 2025年6月 | 跨境电商专区新增地域 | 跨境电商专区新上线地域：美国（华盛顿）、日本（东京） | 暂无 | 跨境电商专区 |
 | 2025年6月 | 跨境电商专区新增套餐 | 跨境电商专区新增套餐配置 | 暂无 | 跨境电商专区 |
 | 2024年8月 | 常规专区海外地域新增套餐 | 常规专区海外地域新增套餐配置 | 暂无 | 常规专区 |
